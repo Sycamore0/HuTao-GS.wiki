@@ -10,3 +10,5 @@ npm i typescript
 npm i tsc-alias
 ```
 # [Git](https://git-scm.com/downloads) (Optional)
+# Notice
+Remember to configure environment variables!
