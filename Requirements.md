@@ -1,6 +1,6 @@
-# [Node-Js](https://nodejs.org/en/) (Recommend Version: v16.16.0+)
+# [Node-Js](https://nodejs.org/en/) (Recommended Version: v16.16.0+)
 # [npm](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm)
-# [OpenSSL](https://slproweb.com/products/Win32OpenSSL.html) (Recommend Version: 1.1.1q)
+# [OpenSSL](https://slproweb.com/products/Win32OpenSSL.html) (Recommended Version: 1.1.1q)
 # [Typescript](https://www.npmjs.com/package/typescript)
 ```
 npm i typescript
