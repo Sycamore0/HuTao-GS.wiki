@@ -9,10 +9,12 @@ Usage:
  help console           - Console controls
 ```
 # Console controls
+```
 Page up/Page down   - Scroll up/down
 Up arrow/Down arrow - Previous/Next command
 Tab/Right arrow     - Auto complete
 Escape              - Cancel input
+```
 # Command list
 ```
 help [category:str] [command:str] - Show help messages
